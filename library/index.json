@@ -25,11 +25,12 @@
     "PCBView_SPI": {
       "names": [
         "DW3000",
-        "DWM3000"
+        "DWM3000",
+        "ILI9488_TFT_4.0_SPI"
       ],
       "url": "library/PCBView_SPI.kicad_sym",
       "file": true,
-      "credit": "CyberPCB (datasheets Qorvo/Decawave DW3000 v1.3, DWM3000 Rev B)"
+      "credit": "CyberPCB (datasheets Qorvo/Decawave DW3000 v1.3, DWM3000 Rev B; LCDwiki 4.0inch SPI Module)"
     },
     "PCBView_Module": {
       "names": [
@@ -64,10 +65,11 @@
       "names": [
         "Bosch_LGA-14_2.5x3mm_P0.5mm_BMI323",
         "Qorvo_QFN-40_5x5mm_P0.4mm_DW3000",
-        "Qorvo_DWM3000"
+        "Qorvo_DWM3000",
+        "TFT_Module_4.0in_ILI9488_SPI"
       ],
       "url": "library/PCBView_Package.pretty/{name}.kicad_mod",
-      "credit": "CyberPCB (datasheets Bosch Sensortec BST-BMI323-DS000-13, Qorvo DW3000 v1.3, Qorvo DWM3000 Rev B)"
+      "credit": "CyberPCB (datasheets Bosch Sensortec BST-BMI323-DS000-13, Qorvo DW3000 v1.3, Qorvo DWM3000 Rev B, LCDwiki 4.0inch SPI Module)"
     }
   }
 }
