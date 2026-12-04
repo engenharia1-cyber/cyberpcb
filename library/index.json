@@ -66,7 +66,8 @@
         "Bosch_LGA-14_2.5x3mm_P0.5mm_BMI323",
         "Qorvo_QFN-40_5x5mm_P0.4mm_DW3000",
         "Qorvo_DWM3000",
-        "TFT_Module_4.0in_ILI9488_SPI"
+        "TFT_Module_4.0in_ILI9488_SPI",
+        "SW_Tactile_12x12x9.5mm_THT"
       ],
       "url": "library/PCBView_Package.pretty/{name}.kicad_mod",
       "credit": "CyberPCB (datasheets Bosch Sensortec BST-BMI323-DS000-13, Qorvo DW3000 v1.3, Qorvo DWM3000 Rev B, LCDwiki 4.0inch SPI Module)"
