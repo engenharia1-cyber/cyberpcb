@@ -26,7 +26,8 @@
       "names": [
         "DW3000",
         "DWM3000",
-        "ILI9488_TFT_4.0_SPI"
+        "ILI9488_TFT_4.0_SPI",
+        "ILI9488_TFT_4.0_SPI_PADS"
       ],
       "url": "library/PCBView_SPI.kicad_sym",
       "file": true,
@@ -67,6 +68,7 @@
         "Qorvo_QFN-40_5x5mm_P0.4mm_DW3000",
         "Qorvo_DWM3000",
         "TFT_Module_4.0in_ILI9488_SPI",
+        "TFT_Module_4.0in_ILI9488_SPI_Pads",
         "SW_Tactile_12x12x9.5mm_THT"
       ],
       "url": "library/PCBView_Package.pretty/{name}.kicad_mod",
