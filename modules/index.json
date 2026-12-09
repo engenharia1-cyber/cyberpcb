@@ -6,6 +6,12 @@
   "time": 1796821551799
  },
  {
+  "name": "ESP32S3",
+  "file": "ESP32S3.modulo.json",
+  "parts": 6,
+  "time": 1796824380336
+ },
+ {
   "name": "Fonte TPS",
   "file": "Fonte_TPS.modulo.json",
   "parts": 11,
