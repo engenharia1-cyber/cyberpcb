@@ -4,5 +4,11 @@
   "file": "Fonte_TPS.modulo.json",
   "parts": 11,
   "time": 1796821499054
+ },
+ {
+  "name": "RS485",
+  "file": "RS485.modulo.json",
+  "parts": 13,
+  "time": 1796821535333
  }
 ]
