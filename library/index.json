@@ -22,6 +22,27 @@
       "file": true,
       "credit": "PCBView (datasheets Microchip DS21379B, DS20001373D)"
     },
+    "PCBView_Supervisor": {
+      "names": [
+        "MAX809STRG",
+        "MAX809LTRG",
+        "MAX809MTRG",
+        "MAX809JTRG",
+        "MAX809TTRG",
+        "MAX809RTRG",
+        "MAX809ZTRG",
+        "MAX810STRG",
+        "MAX810LTRG",
+        "MAX810MTRG",
+        "MAX810JTRG",
+        "MAX810TTRG",
+        "MAX810RTRG",
+        "MAX810ZTRG"
+      ],
+      "url": "library/PCBView_Supervisor.kicad_sym",
+      "file": true,
+      "credit": "CyberPCB (datasheet onsemi MAX809S/D: MAX809/MAX810, SOT-23)"
+    },
     "PCBView_SPI": {
       "names": [
         "DW3000",
