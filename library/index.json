@@ -80,6 +80,14 @@
       "url": "library/PCBView_Module.kicad_sym",
       "file": true,
       "credit": "CyberPCB (módulos na disposição da placa, a partir dos símbolos e footprints do KiCad)"
+    },
+    "PCBView_Connector": {
+      "names": [
+        "SICMA_24"
+      ],
+      "url": "library/PCBView_Connector.kicad_sym",
+      "file": true,
+      "credit": "CyberPCB (Amphenol FCI Sicma 24 vias, do footprint de placa já fabricada)"
     }
   },
   "fp": {
@@ -94,6 +102,13 @@
       ],
       "url": "library/PCBView_Package.pretty/{name}.kicad_mod",
       "credit": "CyberPCB (datasheets Bosch Sensortec BST-BMI323-DS000-13, Qorvo DW3000 v1.3, Qorvo DWM3000 Rev B, LCDwiki 4.0inch SPI Module)"
+    },
+    "PCBView_Connector": {
+      "names": [
+        "Amphenol_FCI_Sicma_24_3x8_Horizontal"
+      ],
+      "url": "library/PCBView_Connector.pretty/{name}.kicad_mod",
+      "credit": "CyberPCB (Amphenol FCI Sicma 24 vias 3x8 90°, de placa já fabricada)"
     }
   }
 }
