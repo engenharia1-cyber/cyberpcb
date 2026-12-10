@@ -1,0 +1,31 @@
+{
+ "source": "Circuit Studio 3D (github: Arslan Sadiq, MIT) public/models",
+ "files": [
+  "arduino-uno-r3.glb",
+  "dvr8825.glb",
+  "dvr8825.manifest.json",
+  "esp32-30pin.glb",
+  "esp32-30pin.manifest.json",
+  "esp32-c3-zero.glb",
+  "esp32-c3-zero.manifest.json",
+  "esp32-c6-supermini.glb",
+  "esp32-c6-supermini.manifest.json",
+  "esp32-wroom.glb",
+  "esp32-wroom.manifest.json",
+  "esp32-wroom.pins.json",
+  "ldr.glb",
+  "ldr.manifest.json",
+  "led-3mm.glb",
+  "led-3mm.manifest.json",
+  "resistor.glb",
+  "resistor.manifest.json",
+  "sonoff-cam-s3w.glb",
+  "sonoff-cam-s3w.manifest.json",
+  "stepper-24byj-48.glb",
+  "stepper-24byj-48.manifest.json",
+  "usb-a-breakout.glb",
+  "usb-a-breakout.manifest.json",
+  "yd-esp32-s3-v34-medium.glb",
+  "yd-esp32-s3-v34.manifest.json"
+ ]
+}
