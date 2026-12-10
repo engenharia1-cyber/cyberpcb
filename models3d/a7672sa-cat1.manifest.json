@@ -1,0 +1,147 @@
+{
+ "component": {
+  "id": "a7672sa-cat1",
+  "modelId": "a7672sa-cat1",
+  "name": "A7672SA CAT1 (A767x)",
+  "dimensions": [
+   39,
+   38,
+   12.3
+  ],
+  "pins": [
+   {
+    "id": "1",
+    "label": "GND",
+    "side": "bottom",
+    "index": 0,
+    "physicalPosition": 1,
+    "electrical": "ground",
+    "localPosition": [
+     -8.02,
+     -16.6,
+     -8.5
+    ],
+    "exitDirection": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "id": "2",
+    "label": "URX",
+    "side": "bottom",
+    "index": 1,
+    "physicalPosition": 2,
+    "electrical": "digital-inout",
+    "localPosition": [
+     -5.48,
+     -16.6,
+     -8.5
+    ],
+    "exitDirection": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "id": "3",
+    "label": "UTX",
+    "side": "bottom",
+    "index": 2,
+    "physicalPosition": 3,
+    "electrical": "digital-inout",
+    "localPosition": [
+     -2.94,
+     -16.6,
+     -8.5
+    ],
+    "exitDirection": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "id": "4",
+    "label": "PWR-K",
+    "side": "bottom",
+    "index": 3,
+    "physicalPosition": 4,
+    "electrical": "digital-inout",
+    "localPosition": [
+     -0.4,
+     -16.6,
+     -8.5
+    ],
+    "exitDirection": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "id": "5",
+    "label": "5-12V",
+    "side": "bottom",
+    "index": 4,
+    "physicalPosition": 5,
+    "electrical": "power-in",
+    "localPosition": [
+     2.14,
+     -16.6,
+     -8.5
+    ],
+    "exitDirection": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "id": "6",
+    "label": "GND",
+    "side": "bottom",
+    "index": 5,
+    "physicalPosition": 6,
+    "electrical": "ground",
+    "localPosition": [
+     4.68,
+     -16.6,
+     -8.5
+    ],
+    "exitDirection": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "id": "7",
+    "label": "SLEEP",
+    "side": "bottom",
+    "index": 6,
+    "physicalPosition": 7,
+    "electrical": "digital-inout",
+    "localPosition": [
+     7.22,
+     -16.6,
+     -8.5
+    ],
+    "exitDirection": [
+     0,
+     0,
+     -1
+    ]
+   }
+  ],
+  "geometry": {
+   "kind": "model",
+   "modelFormat": "glb",
+   "modelUrl": "/models/a7672sa-cat1.glb",
+   "category": "Comunicação",
+   "modelSource": "CyberPCB: desenhado a partir de fotos da placa; módulo A7672SA 24 x 24 x 2,4 mm (SIMCom)"
+  }
+ }
+}

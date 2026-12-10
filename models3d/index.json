@@ -1,6 +1,8 @@
 {
- "source": "Circuit Studio 3D (github: Arslan Sadiq, MIT) public/models",
+ "source": "Circuit Studio 3D (github: Arslan Sadiq, MIT) public/models; a7672sa-cat1: CyberPCB, drawn from photos",
  "files": [
+  "a7672sa-cat1.glb",
+  "a7672sa-cat1.manifest.json",
   "arduino-uno-r3.glb",
   "dvr8825.glb",
   "dvr8825.manifest.json",
