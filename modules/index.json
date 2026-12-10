@@ -18,6 +18,12 @@
   "time": 1796821499054
  },
  {
+  "name": "Fonte TPS 5V e 3.3V",
+  "file": "Fonte_TPS_5V_e_3.3V.modulo.json",
+  "parts": 20,
+  "time": 1796913030118
+ },
+ {
   "name": "RS485",
   "file": "RS485.modulo.json",
   "parts": 13,
