@@ -6,6 +6,12 @@
   "time": 1796821551799
  },
  {
+  "name": "CAN1",
+  "file": "CAN1.modulo.json",
+  "parts": 7,
+  "time": 1796996350144
+ },
+ {
   "name": "ESP32S3",
   "file": "ESP32S3.modulo.json",
   "parts": 6,
