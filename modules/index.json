@@ -18,6 +18,12 @@
   "time": 1797081817810
  },
  {
+  "name": "CN. Grav. STM32",
+  "file": "CN._Grav._STM32.modulo.json",
+  "parts": 5,
+  "time": 1797081868970
+ },
+ {
   "name": "ESP32-S3 A7672",
   "file": "ESP32-S3_A7672.modulo.json",
   "parts": 13,
