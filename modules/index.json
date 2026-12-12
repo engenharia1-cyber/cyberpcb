@@ -36,6 +36,12 @@
   "time": 1796996028062
  },
  {
+  "name": "Leds",
+  "file": "Leds.modulo.json",
+  "parts": 6,
+  "time": 1797082059944
+ },
+ {
   "name": "RS485",
   "file": "RS485.modulo.json",
   "parts": 13,
