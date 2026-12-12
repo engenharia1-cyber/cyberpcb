@@ -46,5 +46,11 @@
   "file": "RS485.modulo.json",
   "parts": 13,
   "time": 1796821535333
+ },
+ {
+  "name": "STM32C092",
+  "file": "STM32C092.modulo.json",
+  "parts": 3,
+  "time": 1797081860781
  }
 ]
