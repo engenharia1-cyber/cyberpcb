@@ -42,6 +42,12 @@
   "time": 1796996028062
  },
  {
+  "name": "Joysticks",
+  "file": "Joysticks.modulo.json",
+  "parts": 12,
+  "time": 1797084344787
+ },
+ {
   "name": "Leds",
   "file": "Leds.modulo.json",
   "parts": 6,
