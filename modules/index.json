@@ -42,6 +42,12 @@
   "time": 1797082059944
  },
  {
+  "name": "LORA",
+  "file": "LORA.modulo.json",
+  "parts": 5,
+  "time": 1797082518149
+ },
+ {
   "name": "RS485",
   "file": "RS485.modulo.json",
   "parts": 13,
