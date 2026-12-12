@@ -12,6 +12,12 @@
   "time": 1796996350144
  },
  {
+  "name": "ESP32-S3 A7672",
+  "file": "ESP32-S3_A7672.modulo.json",
+  "parts": 13,
+  "time": 1797081807596
+ },
+ {
   "name": "ESP32S3",
   "file": "ESP32S3.modulo.json",
   "parts": 6,
