@@ -12,6 +12,12 @@
   "time": 1796996350144
  },
  {
+  "name": "CN. Grav. ESP32",
+  "file": "CN._Grav._ESP32.modulo.json",
+  "parts": 1,
+  "time": 1797081817810
+ },
+ {
   "name": "ESP32-S3 A7672",
   "file": "ESP32-S3_A7672.modulo.json",
   "parts": 13,
