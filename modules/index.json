@@ -24,6 +24,12 @@
   "time": 1797081807596
  },
  {
+  "name": "FONTE Auto ligada",
+  "file": "FONTE_Auto_ligada.modulo.json",
+  "parts": 16,
+  "time": 1797083729722
+ },
+ {
   "name": "Fonte TPS",
   "file": "Fonte_TPS.modulo.json",
   "parts": 11,
