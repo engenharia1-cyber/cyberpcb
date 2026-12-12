@@ -48,6 +48,12 @@
   "time": 1797085537421
  },
  {
+  "name": "LED RGB",
+  "file": "LED_RGB.modulo.json",
+  "parts": 4,
+  "time": 1797085567079
+ },
+ {
   "name": "Leds",
   "file": "Leds.modulo.json",
   "parts": 6,
