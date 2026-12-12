@@ -1,0 +1,473 @@
+{
+ "component": {
+  "id": "placa-ihm",
+  "modelId": "placa-ihm",
+  "name": "placa_ihm",
+  "dimensions": [
+   120,
+   88,
+   14.1
+  ],
+  "pins": [
+   {
+    "id": "CN1-1",
+    "label": "CN1-1 GND",
+    "side": "bottom",
+    "index": 0,
+    "physicalPosition": 1,
+    "net": "GND",
+    "localPosition": [
+     53.0342,
+     -20.9489,
+     -5.1
+    ],
+    "exitDirection": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "id": "CN1-2",
+    "label": "CN1-2 NetCN1_2",
+    "side": "bottom",
+    "index": 1,
+    "physicalPosition": 2,
+    "net": "NetCN1_2",
+    "localPosition": [
+     53.0342,
+     -18.4089,
+     -5.1
+    ],
+    "exitDirection": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "id": "CN1-3",
+    "label": "CN1-3 NetCN1_3",
+    "side": "bottom",
+    "index": 2,
+    "physicalPosition": 3,
+    "net": "NetCN1_3",
+    "localPosition": [
+     53.0342,
+     -15.8689,
+     -5.1
+    ],
+    "exitDirection": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "id": "CN1-4",
+    "label": "CN1-4 VCC",
+    "side": "bottom",
+    "index": 3,
+    "physicalPosition": 4,
+    "net": "VCC",
+    "localPosition": [
+     53.0342,
+     -13.3289,
+     -5.1
+    ],
+    "exitDirection": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "id": "CN2-1",
+    "label": "CN2-1 VCC",
+    "side": "bottom",
+    "index": 4,
+    "physicalPosition": 1,
+    "net": "VCC",
+    "localPosition": [
+     -52.96,
+     -13.4813,
+     -5.1
+    ],
+    "exitDirection": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "id": "CN2-2",
+    "label": "CN2-2 CANL",
+    "side": "bottom",
+    "index": 5,
+    "physicalPosition": 2,
+    "net": "CANL",
+    "localPosition": [
+     -52.96,
+     -16.0213,
+     -5.1
+    ],
+    "exitDirection": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "id": "CN2-3",
+    "label": "CN2-3 CANH",
+    "side": "bottom",
+    "index": 6,
+    "physicalPosition": 3,
+    "net": "CANH",
+    "localPosition": [
+     -52.96,
+     -18.5613,
+     -5.1
+    ],
+    "exitDirection": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "id": "CN2-4",
+    "label": "CN2-4 GND",
+    "side": "bottom",
+    "index": 7,
+    "physicalPosition": 4,
+    "net": "GND",
+    "localPosition": [
+     -52.96,
+     -21.1013,
+     -5.1
+    ],
+    "exitDirection": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "id": "DS2-1",
+    "label": "DS2-1 3.3V",
+    "side": "bottom",
+    "index": 8,
+    "physicalPosition": 1,
+    "net": "3.3V",
+    "localPosition": [
+     54.6598,
+     6.1275,
+     -5.1
+    ],
+    "exitDirection": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "id": "DS2-2",
+    "label": "DS2-2 GND",
+    "side": "bottom",
+    "index": 9,
+    "physicalPosition": 2,
+    "net": "GND",
+    "localPosition": [
+     54.6598,
+     8.6675,
+     -5.1
+    ],
+    "exitDirection": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "id": "DS2-3",
+    "label": "DS2-3 D_CS",
+    "side": "bottom",
+    "index": 10,
+    "physicalPosition": 3,
+    "net": "D_CS",
+    "localPosition": [
+     54.6598,
+     11.2075,
+     -5.1
+    ],
+    "exitDirection": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "id": "DS2-4",
+    "label": "DS2-4 D_RESET",
+    "side": "bottom",
+    "index": 11,
+    "physicalPosition": 4,
+    "net": "D_RESET",
+    "localPosition": [
+     54.6598,
+     13.7475,
+     -5.1
+    ],
+    "exitDirection": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "id": "DS2-5",
+    "label": "DS2-5 D_DC",
+    "side": "bottom",
+    "index": 12,
+    "physicalPosition": 5,
+    "net": "D_DC",
+    "localPosition": [
+     54.6598,
+     16.2875,
+     -5.1
+    ],
+    "exitDirection": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "id": "DS2-6",
+    "label": "DS2-6 D_MOSI",
+    "side": "bottom",
+    "index": 13,
+    "physicalPosition": 6,
+    "net": "D_MOSI",
+    "localPosition": [
+     54.6598,
+     18.8275,
+     -5.1
+    ],
+    "exitDirection": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "id": "DS2-7",
+    "label": "DS2-7 D_SCK",
+    "side": "bottom",
+    "index": 14,
+    "physicalPosition": 7,
+    "net": "D_SCK",
+    "localPosition": [
+     54.6598,
+     21.3675,
+     -5.1
+    ],
+    "exitDirection": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "id": "DS2-8",
+    "label": "DS2-8 D_LED",
+    "side": "bottom",
+    "index": 15,
+    "physicalPosition": 8,
+    "net": "D_LED",
+    "localPosition": [
+     54.6598,
+     23.9075,
+     -5.1
+    ],
+    "exitDirection": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "id": "DS2-9",
+    "label": "DS2-9",
+    "side": "bottom",
+    "index": 16,
+    "physicalPosition": 9,
+    "localPosition": [
+     54.6598,
+     26.4475,
+     -5.1
+    ],
+    "exitDirection": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "id": "DS2-10",
+    "label": "DS2-10",
+    "side": "bottom",
+    "index": 17,
+    "physicalPosition": 10,
+    "localPosition": [
+     54.6598,
+     28.9875,
+     -5.1
+    ],
+    "exitDirection": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "id": "DS2-11",
+    "label": "DS2-11",
+    "side": "bottom",
+    "index": 18,
+    "physicalPosition": 11,
+    "localPosition": [
+     54.6598,
+     31.5275,
+     -5.1
+    ],
+    "exitDirection": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "id": "DS2-12",
+    "label": "DS2-12",
+    "side": "bottom",
+    "index": 19,
+    "physicalPosition": 12,
+    "localPosition": [
+     54.6598,
+     34.0675,
+     -5.1
+    ],
+    "exitDirection": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "id": "DS2-13",
+    "label": "DS2-13",
+    "side": "bottom",
+    "index": 20,
+    "physicalPosition": 13,
+    "localPosition": [
+     54.6598,
+     36.6075,
+     -5.1
+    ],
+    "exitDirection": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "id": "DS2-14",
+    "label": "DS2-14",
+    "side": "bottom",
+    "index": 21,
+    "physicalPosition": 14,
+    "localPosition": [
+     54.6598,
+     39.1475,
+     -5.1
+    ],
+    "exitDirection": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "id": "DS2-15",
+    "label": "DS2-15",
+    "side": "bottom",
+    "index": 22,
+    "physicalPosition": 15,
+    "localPosition": [
+     -49.3802,
+     19.3675,
+     -5.1
+    ],
+    "exitDirection": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "id": "DS2-16",
+    "label": "DS2-16",
+    "side": "bottom",
+    "index": 23,
+    "physicalPosition": 16,
+    "localPosition": [
+     -49.3802,
+     21.9075,
+     -5.1
+    ],
+    "exitDirection": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "id": "DS2-17",
+    "label": "DS2-17",
+    "side": "bottom",
+    "index": 24,
+    "physicalPosition": 17,
+    "localPosition": [
+     -49.3802,
+     24.4475,
+     -5.1
+    ],
+    "exitDirection": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "id": "DS2-18",
+    "label": "DS2-18",
+    "side": "bottom",
+    "index": 25,
+    "physicalPosition": 18,
+    "localPosition": [
+     -49.3802,
+     26.9875,
+     -5.1
+    ],
+    "exitDirection": [
+     0,
+     0,
+     -1
+    ]
+   }
+  ]
+ },
+ "source": "CyberPCB"
+}
