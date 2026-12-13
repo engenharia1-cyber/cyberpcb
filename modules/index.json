@@ -60,6 +60,12 @@
   "time": 1797082059944
  },
  {
+  "name": "LORA",
+  "file": "LORA.modulo.json",
+  "parts": 4,
+  "time": 1797168127820
+ },
+ {
   "name": "MOD._LORA",
   "file": "MOD._LORA.modulo.json",
   "parts": 5,
