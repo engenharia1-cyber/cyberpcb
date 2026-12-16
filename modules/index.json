@@ -78,6 +78,12 @@
   "time": 1796821535333
  },
  {
+  "name": "RTC",
+  "file": "RTC.modulo.json",
+  "parts": 6,
+  "time": 1797424165260
+ },
+ {
   "name": "STM32C092",
   "file": "STM32C092.modulo.json",
   "parts": 3,
