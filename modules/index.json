@@ -72,6 +72,12 @@
   "time": 1797121262578
  },
  {
+  "name": "REC. LIN",
+  "file": "REC._LIN.modulo.json",
+  "parts": 5,
+  "time": 1797608425035
+ },
+ {
   "name": "RS485",
   "file": "RS485.modulo.json",
   "parts": 13,
