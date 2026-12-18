@@ -90,6 +90,12 @@
   "time": 1797081860781
  },
  {
+  "name": "TRANS. LIN",
+  "file": "TRANS._LIN.modulo.json",
+  "parts": 5,
+  "time": 1797608416865
+ },
+ {
   "name": "WatchDog_Externo",
   "file": "WatchDog_Externo.modulo.json",
   "parts": 10,
