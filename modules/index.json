@@ -66,6 +66,12 @@
   "time": 1797082059944
  },
  {
+  "name": "Leds WS2812",
+  "file": "Leds_WS2812.modulo.json",
+  "parts": 4,
+  "time": 1797689239958
+ },
+ {
   "name": "LORA",
   "file": "LORA.modulo.json",
   "parts": 4,
