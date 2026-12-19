@@ -18,6 +18,12 @@
   "time": 1797085266137
  },
  {
+  "name": "Display ILI9488",
+  "file": "Display_ILI9488.modulo.json",
+  "parts": 1,
+  "time": 1797690116086
+ },
+ {
   "name": "ESP32-S3 A7672",
   "file": "ESP32-S3_A7672.modulo.json",
   "parts": 13,
