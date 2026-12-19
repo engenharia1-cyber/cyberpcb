@@ -26,8 +26,8 @@
  {
   "name": "ESP32-S3 display",
   "file": "ESP32-S3_display.modulo.json",
-  "parts": 8,
-  "time": 1797688704096
+  "parts": 4,
+  "time": 1797688931530
  },
  {
   "name": "FONTE Auto ligada",
