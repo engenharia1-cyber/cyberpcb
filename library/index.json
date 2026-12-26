@@ -3,11 +3,12 @@
   "sym": {
     "PCBView_Sensor": {
       "names": [
-        "BMI323"
+        "BMI323",
+        "RPI-0226"
       ],
       "url": "library/PCBView_Sensor.kicad_sym",
       "file": true,
-      "credit": "PCBView (datasheet Bosch Sensortec BST-BMI323-DS000-13)"
+      "credit": "PCBView (datasheets Bosch Sensortec BST-BMI323-DS000-13, ROHM RPI-0226)"
     },
     "PCBView_Regulator": {
       "names": [
@@ -98,10 +99,12 @@
         "Qorvo_DWM3000",
         "TFT_Module_4.0in_ILI9488_SPI",
         "TFT_Module_4.0in_ILI9488_SPI_Pads",
-        "SW_Tactile_12x12x9.5mm_THT"
+        "SW_Tactile_12x12x9.5mm_THT",
+        "ROHM_RPI-0226",
+        "Potentiometer_SMD_Hollow_5.1mm_P2.5mm"
       ],
       "url": "library/PCBView_Package.pretty/{name}.kicad_mod",
-      "credit": "CyberPCB (datasheets Bosch Sensortec BST-BMI323-DS000-13, Qorvo DW3000 v1.3, Qorvo DWM3000 Rev B, LCDwiki 4.0inch SPI Module)"
+      "credit": "CyberPCB (datasheets Bosch Sensortec BST-BMI323-DS000-13, Qorvo DW3000 v1.3, Qorvo DWM3000 Rev B, LCDwiki 4.0inch SPI Module, ROHM RPI-0226, potenciômetro SMD de rotor vazado de placa já fabricada)"
     },
     "PCBView_Connector": {
       "names": [
